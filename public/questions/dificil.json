@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "piloto-1",
+  "questions": [
+    {
+      "id": "dificil-001",
+      "difficulty": "dificil",
+      "category": "pensamento_computacional",
+      "question": "Um laço externo repete 3 vezes e o interno 4 vezes. Quantas vezes a ação interna ocorre?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A ação interna executa quatro vezes para cada uma das três repetições externas: 3 × 4 = 12.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-002",
+      "difficulty": "dificil",
+      "category": "eletronica",
+      "question": "Em um resistor de 1.000 Ω sob 5 V, qual é a corrente ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 A"
+        },
+        {
+          "id": "b",
+          "text": "5 mA"
+        },
+        {
+          "id": "c",
+          "text": "500 mA"
+        },
+        {
+          "id": "d",
+          "text": "0,5 A"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Pela lei de Ohm, I = V/R = 5/1000 A = 0,005 A, ou 5 mA.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-003",
+      "difficulty": "dificil",
+      "category": "pensamento_computacional",
+      "question": "Qual expressão é verdadeira para x = 7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x < 3"
+        },
+        {
+          "id": "b",
+          "text": "x == 5"
+        },
+        {
+          "id": "c",
+          "text": "x > 5 e x < 10"
+        },
+        {
+          "id": "d",
+          "text": "x > 10"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Sete é maior que cinco e menor que dez, então as duas condições são verdadeiras.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-004",
+      "difficulty": "dificil",
+      "category": "robotica",
+      "question": "Um sensor oscila perto do limite e faz a luz piscar. Qual estratégia ajuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar a velocidade do laço"
+        },
+        {
+          "id": "b",
+          "text": "Remover todas as leituras"
+        },
+        {
+          "id": "c",
+          "text": "Inverter os fios sempre"
+        },
+        {
+          "id": "d",
+          "text": "Usar limites diferentes para ligar e desligar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A histerese usa limites distintos para ligar e desligar, reduzindo oscilações perto de um único limite.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-005",
+      "difficulty": "dificil",
+      "category": "computacao",
+      "question": "Um problema é dividido em partes menores e mais fáceis. Como chamamos isso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Decomposição"
+        },
+        {
+          "id": "b",
+          "text": "Criptografia"
+        },
+        {
+          "id": "c",
+          "text": "Compilação"
+        },
+        {
+          "id": "d",
+          "text": "Transmissão"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Decomposição consiste em dividir um problema maior em partes menores que podem ser resolvidas.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-006",
+      "difficulty": "dificil",
+      "category": "pensamento_computacional",
+      "question": "Uma busca binária precisa que a lista esteja em qual condição?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sem números repetidos"
+        },
+        {
+          "id": "b",
+          "text": "Ordenada pelo critério da busca"
+        },
+        {
+          "id": "c",
+          "text": "Com exatamente dez elementos"
+        },
+        {
+          "id": "d",
+          "text": "Guardada na internet"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "A ordenação permite descartar metade do intervalo a cada comparação.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-007",
+      "difficulty": "dificil",
+      "category": "eletronica",
+      "question": "Dois resistores de 100 Ω são ligados em série. Qual a resistência equivalente ideal?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 Ω"
+        },
+        {
+          "id": "b",
+          "text": "100 Ω"
+        },
+        {
+          "id": "c",
+          "text": "200 Ω"
+        },
+        {
+          "id": "d",
+          "text": "10.000 Ω"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Em série, as resistências se somam: 100 + 100 = 200 Ω.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "dificil-008",
+      "difficulty": "dificil",
+      "category": "cidadania_digital",
+      "question": "Um site estático publica um JSON com respostas. Quem pode ler esse arquivo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apenas o criador"
+        },
+        {
+          "id": "b",
+          "text": "Somente o mediador"
+        },
+        {
+          "id": "c",
+          "text": "Apenas quem conhece a senha do computador"
+        },
+        {
+          "id": "d",
+          "text": "Qualquer pessoa que consiga acessar o arquivo público"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Arquivos públicos de um site podem ser inspecionados pelo navegador; o frontend não mantém esses dados em segredo.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    }
+  ]
+}

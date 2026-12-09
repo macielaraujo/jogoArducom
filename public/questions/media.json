@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "piloto-1",
+  "questions": [
+    {
+      "id": "media-001",
+      "difficulty": "media",
+      "category": "pensamento_computacional",
+      "question": "Qual estrutura permite repetir uma tarefa várias vezes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laço de repetição"
+        },
+        {
+          "id": "b",
+          "text": "Comentário"
+        },
+        {
+          "id": "c",
+          "text": "Nome de variável"
+        },
+        {
+          "id": "d",
+          "text": "Conector"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Um laço executa um bloco de instruções repetidamente.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-002",
+      "difficulty": "media",
+      "category": "eletronica",
+      "question": "Por que usar um resistor em série com um LED?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para guardar dados"
+        },
+        {
+          "id": "b",
+          "text": "Para limitar a corrente"
+        },
+        {
+          "id": "c",
+          "text": "Para criar movimento"
+        },
+        {
+          "id": "d",
+          "text": "Para medir distância"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "O resistor dimensionado corretamente limita a corrente no circuito do LED.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-003",
+      "difficulty": "media",
+      "category": "robotica",
+      "question": "Uma luz automática deve acender apenas no escuro. De qual informação ela precisa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da cor da parede"
+        },
+        {
+          "id": "b",
+          "text": "Do dia do mês"
+        },
+        {
+          "id": "c",
+          "text": "Da luminosidade ambiente"
+        },
+        {
+          "id": "d",
+          "text": "Do nome do usuário"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "A leitura de luminosidade permite decidir se o ambiente está escuro.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-004",
+      "difficulty": "media",
+      "category": "computacao",
+      "question": "O que acontece com dados guardados apenas na memória RAM ao desligar o computador?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Viram um arquivo"
+        },
+        {
+          "id": "b",
+          "text": "Vão para a internet"
+        },
+        {
+          "id": "c",
+          "text": "São impressos"
+        },
+        {
+          "id": "d",
+          "text": "São perdidos"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "A memória RAM é volátil e precisa de alimentação para manter os dados.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-005",
+      "difficulty": "media",
+      "category": "pensamento_computacional",
+      "question": "x começa em 2. Repetimos x = x + 3 duas vezes. Qual o valor final?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Na primeira repetição x passa a 5; na segunda, a 8.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-006",
+      "difficulty": "media",
+      "category": "cidadania_digital",
+      "question": "Uma mensagem pede sua senha com urgência. Qual é a melhor ação?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Responder com a senha"
+        },
+        {
+          "id": "b",
+          "text": "Conferir a solicitação por um canal oficial"
+        },
+        {
+          "id": "c",
+          "text": "Encaminhar para todos"
+        },
+        {
+          "id": "d",
+          "text": "Clicar antes de ler"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Verificar a solicitação por um canal oficial ajuda a reconhecer tentativas de fraude.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-007",
+      "difficulty": "media",
+      "category": "eletronica",
+      "question": "Em um circuito simples aberto, por que o LED não acende?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Há corrente demais"
+        },
+        {
+          "id": "b",
+          "text": "O fio fica mais longo"
+        },
+        {
+          "id": "c",
+          "text": "Não existe caminho fechado para a corrente"
+        },
+        {
+          "id": "d",
+          "text": "O resistor guarda a luz"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "O circuito precisa de um caminho fechado para a corrente circular.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "media-008",
+      "difficulty": "media",
+      "category": "robotica",
+      "question": "Qual sequência representa o funcionamento básico de um sistema automático?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mover, esquecer, repetir"
+        },
+        {
+          "id": "b",
+          "text": "Desligar, mover, ler"
+        },
+        {
+          "id": "c",
+          "text": "Decidir, desligar, medir"
+        },
+        {
+          "id": "d",
+          "text": "Medir, decidir, atuar"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Sensores medem, o programa toma uma decisão e os atuadores executam a ação.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    }
+  ]
+}

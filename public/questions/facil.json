@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "bankVersion": "piloto-1",
+  "questions": [
+    {
+      "id": "facil-001",
+      "difficulty": "facil",
+      "category": "pensamento_computacional",
+      "question": "O que é um algoritmo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma sequência de passos para resolver uma tarefa."
+        },
+        {
+          "id": "b",
+          "text": "Uma peça que armazena energia."
+        },
+        {
+          "id": "c",
+          "text": "Um tipo de tela."
+        },
+        {
+          "id": "d",
+          "text": "Um cabo de rede."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Um algoritmo organiza instruções em uma sequência para realizar uma tarefa.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-002",
+      "difficulty": "facil",
+      "category": "eletronica",
+      "question": "Qual componente é usado para emitir luz em um circuito?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resistor"
+        },
+        {
+          "id": "b",
+          "text": "LED"
+        },
+        {
+          "id": "c",
+          "text": "Botão"
+        },
+        {
+          "id": "d",
+          "text": "Sensor de temperatura"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "O LED é um diodo que emite luz quando conduz corrente nas condições adequadas.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-003",
+      "difficulty": "facil",
+      "category": "robotica",
+      "question": "Em um robô, qual é um exemplo de sensor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma roda"
+        },
+        {
+          "id": "b",
+          "text": "Uma hélice"
+        },
+        {
+          "id": "c",
+          "text": "Um detector de distância"
+        },
+        {
+          "id": "d",
+          "text": "Um motor"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "O sensor de distância fornece informações sobre o ambiente ao robô.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-004",
+      "difficulty": "facil",
+      "category": "cidadania_digital",
+      "question": "Qual atitude ajuda a proteger sua conta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compartilhar sua senha"
+        },
+        {
+          "id": "b",
+          "text": "Usar sua data de aniversário"
+        },
+        {
+          "id": "c",
+          "text": "Repetir a mesma senha sempre"
+        },
+        {
+          "id": "d",
+          "text": "Usar uma senha longa e exclusiva"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Senhas longas e exclusivas reduzem os riscos de acesso indevido.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-005",
+      "difficulty": "facil",
+      "category": "computacao",
+      "question": "Qual destes é um dispositivo de entrada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teclado"
+        },
+        {
+          "id": "b",
+          "text": "Monitor"
+        },
+        {
+          "id": "c",
+          "text": "Caixa de som"
+        },
+        {
+          "id": "d",
+          "text": "Projetor"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "O teclado permite inserir dados e comandos no computador.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-006",
+      "difficulty": "facil",
+      "category": "pensamento_computacional",
+      "question": "Um robô repete “avance” quatro vezes. Quantos avanços ele faz?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dois"
+        },
+        {
+          "id": "b",
+          "text": "Quatro"
+        },
+        {
+          "id": "c",
+          "text": "Seis"
+        },
+        {
+          "id": "d",
+          "text": "Oito"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Cada repetição executa uma vez a instrução de avançar.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-007",
+      "difficulty": "facil",
+      "category": "eletronica",
+      "question": "Antes de mudar os fios de um circuito, o que devemos fazer?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aumentar a tensão"
+        },
+        {
+          "id": "b",
+          "text": "Molhar as mãos"
+        },
+        {
+          "id": "c",
+          "text": "Desligar a alimentação"
+        },
+        {
+          "id": "d",
+          "text": "Encostar os fios entre si"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Desligar a alimentação antes de alterar as ligações ajuda a evitar danos e acidentes.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    },
+    {
+      "id": "facil-008",
+      "difficulty": "facil",
+      "category": "robotica",
+      "question": "Qual componente transforma energia elétrica em movimento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Botão"
+        },
+        {
+          "id": "b",
+          "text": "LED"
+        },
+        {
+          "id": "c",
+          "text": "Resistor"
+        },
+        {
+          "id": "d",
+          "text": "Motor"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Um motor elétrico transforma energia elétrica em movimento mecânico.",
+      "source": null,
+      "reviewStatus": "rascunho"
+    }
+  ]
+}
